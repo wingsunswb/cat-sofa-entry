@@ -1,12 +1,11 @@
 # The Cat Who Definitely Didn't Touch the Sofa
 
-An entry for the make.fun bounty "One Image: The Cat Who Definitely
-Didn't Touch the Sofa":
-https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a
+An entry for the make.fun bounty [One Image: The Cat Who Definitely
+Didn't Touch the Sofa](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a).
 
-![make.fun badge](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)
-![rank badge](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/wingsunswb/cat-sofa-entry/rank.svg)
-![reward badge](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/wingsunswb/cat-sofa-entry/reward.svg)
+[![make.fun badge](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![rank badge](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/wingsunswb/cat-sofa-entry/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
+[![reward badge](https://make.fun/badge/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a/wingsunswb/cat-sofa-entry/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-image-the-cat-who-definitely-didn-t-0fe2977a)
 
 ![Entry image](entry.jpg)
 
